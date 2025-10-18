@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_517d53d7a5f527ffb36036c4b696c299 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_517d53d7a5f527ffb36036c4b696c299" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_517d53d7a5f527ffb36036c4b696c299 = L.map(
+                "map_517d53d7a5f527ffb36036c4b696c299",
+                {
+                    center: [-23.1867782, -45.8854538],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b2cfa3fdbc70d7bad2d6ecd810770958 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b2cfa3fdbc70d7bad2d6ecd810770958.addTo(map_517d53d7a5f527ffb36036c4b696c299);
+        
+    
+            var marker_257ef875d54d0dbe5250d749a9f0ad79 = L.marker(
+                [-23.1867782, -45.8854538],
+                {
+}
+            ).addTo(map_517d53d7a5f527ffb36036c4b696c299);
+        
+    
+            var icon_4cf93220559deed8ccf0fe5a61b9fd4b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90657e0b5999b66df3f5ead1e3e6b946 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aef3356d1cc9b207c1ee975557bc627d = $(`<div id="html_aef3356d1cc9b207c1ee975557bc627d" style="width: 100.0%; height: 100.0%;">São José dos Campos (Centro)</div>`)[0];
+                popup_90657e0b5999b66df3f5ead1e3e6b946.setContent(html_aef3356d1cc9b207c1ee975557bc627d);
+            
+        
+
+        marker_257ef875d54d0dbe5250d749a9f0ad79.bindPopup(popup_90657e0b5999b66df3f5ead1e3e6b946)
+        ;
+
+        
+    
+    
+                marker_257ef875d54d0dbe5250d749a9f0ad79.setIcon(icon_4cf93220559deed8ccf0fe5a61b9fd4b);
+            
+    
+            var marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_27117d4c5ea0fe1d885d0d643ef96ff4 = L.marker(
+                [-23.031448, -45.5612792],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_a084026b5b647356a4a094d2a82ffcef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e2c153176a6dd3d96b2e1884bd1c9921 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cf320b78739634b8c7853d25bd05f25 = $(`<div id="html_3cf320b78739634b8c7853d25bd05f25" style="width: 100.0%; height: 100.0%;">1.Comevap (Laticinios) - Taubate, SP</div>`)[0];
+                popup_e2c153176a6dd3d96b2e1884bd1c9921.setContent(html_3cf320b78739634b8c7853d25bd05f25);
+            
+        
+
+        marker_27117d4c5ea0fe1d885d0d643ef96ff4.bindPopup(popup_e2c153176a6dd3d96b2e1884bd1c9921)
+        ;
+
+        
+    
+    
+                marker_27117d4c5ea0fe1d885d0d643ef96ff4.setIcon(icon_a084026b5b647356a4a094d2a82ffcef);
+            
+    
+            var marker_ba911831bdc318b25d1dfb80181d5ce5 = L.marker(
+                [-23.0298535, -46.9749847],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_d94ddcb1760f1e9ea186570f851ca3f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a03d6bf71fc0c945a26be204f05e815a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35cb4f930d160a26ca46f15fd6b81776 = $(`<div id="html_35cb4f930d160a26ca46f15fd6b81776" style="width: 100.0%; height: 100.0%;">4. Cervejaria Germania (Bebidas) - Vinhedo, SP</div>`)[0];
+                popup_a03d6bf71fc0c945a26be204f05e815a.setContent(html_35cb4f930d160a26ca46f15fd6b81776);
+            
+        
+
+        marker_ba911831bdc318b25d1dfb80181d5ce5.bindPopup(popup_a03d6bf71fc0c945a26be204f05e815a)
+        ;
+
+        
+    
+    
+                marker_ba911831bdc318b25d1dfb80181d5ce5.setIcon(icon_d94ddcb1760f1e9ea186570f851ca3f4);
+            
+    
+            var marker_a724fe7e4828f17bc7ab44bd9a58c750 = L.marker(
+                [-23.5304843, -47.1355473],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_223d481e7fb5a0f875a9a0129b8ada81 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1705c66b0565aa77f3994c8b6d4b9f66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3bf656c7b30cf85f2d40d15dbdb7261d = $(`<div id="html_3bf656c7b30cf85f2d40d15dbdb7261d" style="width: 100.0%; height: 100.0%;">5. Hersheys (Alimentos Processados) - São Roque, SP</div>`)[0];
+                popup_1705c66b0565aa77f3994c8b6d4b9f66.setContent(html_3bf656c7b30cf85f2d40d15dbdb7261d);
+            
+        
+
+        marker_a724fe7e4828f17bc7ab44bd9a58c750.bindPopup(popup_1705c66b0565aa77f3994c8b6d4b9f66)
+        ;
+
+        
+    
+    
+                marker_a724fe7e4828f17bc7ab44bd9a58c750.setIcon(icon_223d481e7fb5a0f875a9a0129b8ada81);
+            
+    
+            var marker_3b3769ce745e581ed8acf293e0c158bb = L.marker(
+                [-21.9476508, -44.1905987],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_8ca9abd98e1b23eddb42706006c698e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a59cd3edd7cd5356f82f0ebfffe54d17 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8cc3706b53e42ad6ee66792cf61d9a11 = $(`<div id="html_8cc3706b53e42ad6ee66792cf61d9a11" style="width: 100.0%; height: 100.0%;">6. Laticinios Bom Jardim (Laticinios) - Bom Jardim de Minas . MG</div>`)[0];
+                popup_a59cd3edd7cd5356f82f0ebfffe54d17.setContent(html_8cc3706b53e42ad6ee66792cf61d9a11);
+            
+        
+
+        marker_3b3769ce745e581ed8acf293e0c158bb.bindPopup(popup_a59cd3edd7cd5356f82f0ebfffe54d17)
+        ;
+
+        
+    
+    
+                marker_3b3769ce745e581ed8acf293e0c158bb.setIcon(icon_8ca9abd98e1b23eddb42706006c698e1);
+            
+    
+            var marker_7cfa70405b0068c6cebb8c08b4d723f5 = L.marker(
+                [-23.4675941, -46.5277704],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_da9a4f7c69881a33b79f46c7e40e22c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ccdaad82b81d3da14f5577fd421ee2e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_095af6f07f15582a7cee94bf2da98ae5 = $(`<div id="html_095af6f07f15582a7cee94bf2da98ae5" style="width: 100.0%; height: 100.0%;">7 Bauducco (Alimentos Processados) - Guarulhos, SP</div>`)[0];
+                popup_ccdaad82b81d3da14f5577fd421ee2e6.setContent(html_095af6f07f15582a7cee94bf2da98ae5);
+            
+        
+
+        marker_7cfa70405b0068c6cebb8c08b4d723f5.bindPopup(popup_ccdaad82b81d3da14f5577fd421ee2e6)
+        ;
+
+        
+    
+    
+                marker_7cfa70405b0068c6cebb8c08b4d723f5.setIcon(icon_da9a4f7c69881a33b79f46c7e40e22c8);
+            
+    
+            var marker_0a477c802463215e771db64035ac3c97 = L.marker(
+                [-18.3632496, -42.792714],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_45097ff09f556c8e9faf587ada0eb82b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe27717c17222a133b3e4e3a6808301c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a331dcb1750c195d5e633bf438a6c53c = $(`<div id="html_a331dcb1750c195d5e633bf438a6c53c" style="width: 100.0%; height: 100.0%;">8 Laticnios Yoguedes (Laticinios) - São Joao do Evangelista, MG</div>`)[0];
+                popup_fe27717c17222a133b3e4e3a6808301c.setContent(html_a331dcb1750c195d5e633bf438a6c53c);
+            
+        
+
+        marker_0a477c802463215e771db64035ac3c97.bindPopup(popup_fe27717c17222a133b3e4e3a6808301c)
+        ;
+
+        
+    
+    
+                marker_0a477c802463215e771db64035ac3c97.setIcon(icon_45097ff09f556c8e9faf587ada0eb82b);
+            
+    
+            var marker_c83f5bc0ac2b61956748a1b214a563bb = L.marker(
+                [-23.0949649, -46.7148565],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_10b14ded706f7065a1ddf62f5b1ac8bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_208156c70bfea41ee131e33076cdfeca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89c4684f24b95a96e3b111844f7adac7 = $(`<div id="html_89c4684f24b95a96e3b111844f7adac7" style="width: 100.0%; height: 100.0%;">9 Natural One (Bebidas) - Jarinu, SP</div>`)[0];
+                popup_208156c70bfea41ee131e33076cdfeca.setContent(html_89c4684f24b95a96e3b111844f7adac7);
+            
+        
+
+        marker_c83f5bc0ac2b61956748a1b214a563bb.bindPopup(popup_208156c70bfea41ee131e33076cdfeca)
+        ;
+
+        
+    
+    
+                marker_c83f5bc0ac2b61956748a1b214a563bb.setIcon(icon_10b14ded706f7065a1ddf62f5b1ac8bd);
+            
+    
+            var marker_40bf166846b28824550f9567fe802255 = L.marker(
+                [-22.5902619, -46.5249112],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_b5bbc131e460a60ad2c9f247988e4d6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_17e0067ded0d66ca7947aef723cb16e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24ad2c1b437279f03591eae5dbb19ec1 = $(`<div id="html_24ad2c1b437279f03591eae5dbb19ec1" style="width: 100.0%; height: 100.0%;">10 Cervejaria Krill (Bebidas) - Socorro, SP</div>`)[0];
+                popup_17e0067ded0d66ca7947aef723cb16e2.setContent(html_24ad2c1b437279f03591eae5dbb19ec1);
+            
+        
+
+        marker_40bf166846b28824550f9567fe802255.bindPopup(popup_17e0067ded0d66ca7947aef723cb16e2)
+        ;
+
+        
+    
+    
+                marker_40bf166846b28824550f9567fe802255.setIcon(icon_b5bbc131e460a60ad2c9f247988e4d6c);
+            
+    
+            var marker_501ca5070e5016c94ea607c917fea0b8 = L.marker(
+                [-23.1887668, -46.884506],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_237f5f247a1eed9ec785f67b38b983ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_833f45b7ca81207dc44a7469fa899b4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c0538371732d109a0368a110584a3d8 = $(`<div id="html_9c0538371732d109a0368a110584a3d8" style="width: 100.0%; height: 100.0%;">11 Cervejaria Giffa (Bebidas) - Jundiai, SP</div>`)[0];
+                popup_833f45b7ca81207dc44a7469fa899b4c.setContent(html_9c0538371732d109a0368a110584a3d8);
+            
+        
+
+        marker_501ca5070e5016c94ea607c917fea0b8.bindPopup(popup_833f45b7ca81207dc44a7469fa899b4c)
+        ;
+
+        
+    
+    
+                marker_501ca5070e5016c94ea607c917fea0b8.setIcon(icon_237f5f247a1eed9ec785f67b38b983ab);
+            
+    
+            var marker_aedce1571ef9690de616135cb32b72e9 = L.marker(
+                [-23.2110713, -47.5247163],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_7a480bde765fac32f073604c0dff5dbe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6e429f4c720dac904fbb2d33753bbcd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_256767de20a5f3ab2ec1cc87ca59052f = $(`<div id="html_256767de20a5f3ab2ec1cc87ca59052f" style="width: 100.0%; height: 100.0%;">12 Sodebo (Proteina) - Porto Feliz, SP</div>`)[0];
+                popup_d6e429f4c720dac904fbb2d33753bbcd.setContent(html_256767de20a5f3ab2ec1cc87ca59052f);
+            
+        
+
+        marker_aedce1571ef9690de616135cb32b72e9.bindPopup(popup_d6e429f4c720dac904fbb2d33753bbcd)
+        ;
+
+        
+    
+    
+                marker_aedce1571ef9690de616135cb32b72e9.setIcon(icon_7a480bde765fac32f073604c0dff5dbe);
+            
+    
+            var marker_db7043026180a856d1f5d46dcd571e59 = L.marker(
+                [-23.6866428, -46.6246935],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_9850192ecdc56e5ec1671fc13c20f3ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_faf339b2e38405a8b9a3120dd31fc450 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7e8a0af6452b90c2d3c46c11038b4cd = $(`<div id="html_f7e8a0af6452b90c2d3c46c11038b4cd" style="width: 100.0%; height: 100.0%;">13 Maruiti (Alimentos Processados) - Diadema, SP</div>`)[0];
+                popup_faf339b2e38405a8b9a3120dd31fc450.setContent(html_f7e8a0af6452b90c2d3c46c11038b4cd);
+            
+        
+
+        marker_db7043026180a856d1f5d46dcd571e59.bindPopup(popup_faf339b2e38405a8b9a3120dd31fc450)
+        ;
+
+        
+    
+    
+                marker_db7043026180a856d1f5d46dcd571e59.setIcon(icon_9850192ecdc56e5ec1671fc13c20f3ef);
+            
+    
+            var marker_007d5d153e7a04daa15dd8d22039392b = L.marker(
+                [-23.5506507, -46.6333824],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_5ba509177501faea3b02f87f46b82488 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b4fe5f73bebe84ef539eda7e974f023f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eafbc428a1e8362141a61f043ae0a9a4 = $(`<div id="html_eafbc428a1e8362141a61f043ae0a9a4" style="width: 100.0%; height: 100.0%;">14 Food Brands Industria de Prod. Alimenticios (Alimentos Processados) - São Paulo, SP</div>`)[0];
+                popup_b4fe5f73bebe84ef539eda7e974f023f.setContent(html_eafbc428a1e8362141a61f043ae0a9a4);
+            
+        
+
+        marker_007d5d153e7a04daa15dd8d22039392b.bindPopup(popup_b4fe5f73bebe84ef539eda7e974f023f)
+        ;
+
+        
+    
+    
+                marker_007d5d153e7a04daa15dd8d22039392b.setIcon(icon_5ba509177501faea3b02f87f46b82488);
+            
+    
+            var marker_1bf175b71e1857d7d8919cd21aead706 = L.marker(
+                [-23.1887668, -46.884506],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_69b3adae62f5f74acb9e35200bdc9f84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1702bcf3e6e722ac89b42f254b459efa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_708374569ed58983378c69a947ff8311 = $(`<div id="html_708374569ed58983378c69a947ff8311" style="width: 100.0%; height: 100.0%;">15 Bebidas Gragnani Ltda / Ponchito (Bebidas) - Jundiai, SP</div>`)[0];
+                popup_1702bcf3e6e722ac89b42f254b459efa.setContent(html_708374569ed58983378c69a947ff8311);
+            
+        
+
+        marker_1bf175b71e1857d7d8919cd21aead706.bindPopup(popup_1702bcf3e6e722ac89b42f254b459efa)
+        ;
+
+        
+    
+    
+                marker_1bf175b71e1857d7d8919cd21aead706.setIcon(icon_69b3adae62f5f74acb9e35200bdc9f84);
+            
+    
+            var marker_30afd6883a87cca2d02dc49263aee64b = L.marker(
+                [-22.8057839, -45.1908926],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_7a986536885f3d352e70710088cd9ecd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_703bdba225bf253b13cd5c1a04d80312 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24075c34108eb1c8eb662f202781aee5 = $(`<div id="html_24075c34108eb1c8eb662f202781aee5" style="width: 100.0%; height: 100.0%;">16 Laticinio Serramar (Laticinios) - Guaratingueta,SP</div>`)[0];
+                popup_703bdba225bf253b13cd5c1a04d80312.setContent(html_24075c34108eb1c8eb662f202781aee5);
+            
+        
+
+        marker_30afd6883a87cca2d02dc49263aee64b.bindPopup(popup_703bdba225bf253b13cd5c1a04d80312)
+        ;
+
+        
+    
+    
+                marker_30afd6883a87cca2d02dc49263aee64b.setIcon(icon_7a986536885f3d352e70710088cd9ecd);
+            
+    
+            var marker_733a3925582482f2b4d21e6c9979c441 = L.marker(
+                [-23.5234284, -46.1926671],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_f8aa172cb6b24b8a742e15f8a311f2b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6c30678bd8a38efca12731c95591dd9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8e4f1d21e7d875a8390fc5de4d0d18e = $(`<div id="html_b8e4f1d21e7d875a8390fc5de4d0d18e" style="width: 100.0%; height: 100.0%;">17 Bimbo (Alimentos Processados) - Mogi das Cruzes, SP</div>`)[0];
+                popup_6c30678bd8a38efca12731c95591dd9c.setContent(html_b8e4f1d21e7d875a8390fc5de4d0d18e);
+            
+        
+
+        marker_733a3925582482f2b4d21e6c9979c441.bindPopup(popup_6c30678bd8a38efca12731c95591dd9c)
+        ;
+
+        
+    
+    
+                marker_733a3925582482f2b4d21e6c9979c441.setIcon(icon_f8aa172cb6b24b8a742e15f8a311f2b3);
+            
+    
+            var marker_f693eae261ce73bd03bba0f25a7c4105 = L.marker(
+                [-22.2343858, -45.9327241],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_0dca8863d6e8cfe9625a99e2b808f70a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_966ec24b62aba36150c6c36172cc83b1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35087ec7bd7f963d4e6253e591ba34e8 = $(`<div id="html_35087ec7bd7f963d4e6253e591ba34e8" style="width: 100.0%; height: 100.0%;">18 Bimbo, QSR (Alimentos Processados) - Pouso Alegre, MG</div>`)[0];
+                popup_966ec24b62aba36150c6c36172cc83b1.setContent(html_35087ec7bd7f963d4e6253e591ba34e8);
+            
+        
+
+        marker_f693eae261ce73bd03bba0f25a7c4105.bindPopup(popup_966ec24b62aba36150c6c36172cc83b1)
+        ;
+
+        
+    
+    
+                marker_f693eae261ce73bd03bba0f25a7c4105.setIcon(icon_0dca8863d6e8cfe9625a99e2b808f70a);
+            
+    
+            var marker_8c095f6c0b85ecbc5c58be18f07eba17 = L.marker(
+                [-22.3311749, -44.5326347],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_b62e1297252aeb2213d7f85773badb5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0db6a8e3ca5945e2b13ddb018eeef9b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd899691ec8eb7de7259f36312b938ec = $(`<div id="html_cd899691ec8eb7de7259f36312b938ec" style="width: 100.0%; height: 100.0%;">19 Laticinio Serra Selada (Laticinios) - Visconde de Maua, RJ</div>`)[0];
+                popup_a0db6a8e3ca5945e2b13ddb018eeef9b.setContent(html_cd899691ec8eb7de7259f36312b938ec);
+            
+        
+
+        marker_8c095f6c0b85ecbc5c58be18f07eba17.bindPopup(popup_a0db6a8e3ca5945e2b13ddb018eeef9b)
+        ;
+
+        
+    
+    
+                marker_8c095f6c0b85ecbc5c58be18f07eba17.setIcon(icon_b62e1297252aeb2213d7f85773badb5b);
+            
+    
+            var marker_8aaeaed1244e442c0ee8c5a4e2e7d714 = L.marker(
+                [-22.5783685, -44.9642044],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_e982f4adb5128aadd1b0f0054905371d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b26aa287411ae7522172f2d03bb672b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae374da593a76e4b7e360d1be3e815ce = $(`<div id="html_ae374da593a76e4b7e360d1be3e815ce" style="width: 100.0%; height: 100.0%;">20 Danubio Alimentos (Laticinios) - Cruzeiro, SP</div>`)[0];
+                popup_2b26aa287411ae7522172f2d03bb672b.setContent(html_ae374da593a76e4b7e360d1be3e815ce);
+            
+        
+
+        marker_8aaeaed1244e442c0ee8c5a4e2e7d714.bindPopup(popup_2b26aa287411ae7522172f2d03bb672b)
+        ;
+
+        
+    
+    
+                marker_8aaeaed1244e442c0ee8c5a4e2e7d714.setIcon(icon_e982f4adb5128aadd1b0f0054905371d);
+            
+    
+            var marker_1b4aa2c3efaa4123b78e69eb3484ae02 = L.marker(
+                [-21.8726504, -45.672741],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_1f63c27b8f170ab9f2f956825a3cebfd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8476825917288dd7395f11ee4357c8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_99cae88c3eb841f21b33028234272b66 = $(`<div id="html_99cae88c3eb841f21b33028234272b66" style="width: 100.0%; height: 100.0%;">21 Frutty Bebidas (Bebidas) - São Goncalo Sapucai,MG</div>`)[0];
+                popup_e8476825917288dd7395f11ee4357c8c.setContent(html_99cae88c3eb841f21b33028234272b66);
+            
+        
+
+        marker_1b4aa2c3efaa4123b78e69eb3484ae02.bindPopup(popup_e8476825917288dd7395f11ee4357c8c)
+        ;
+
+        
+    
+    
+                marker_1b4aa2c3efaa4123b78e69eb3484ae02.setIcon(icon_1f63c27b8f170ab9f2f956825a3cebfd);
+            
+    
+            var marker_deebc42c08a0b51e1ece522365bb3a31 = L.marker(
+                [-22.283056, -46.369167],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_71f8aa8d4ccbcf8adf0354964fd475ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1df808a54c8948d25ca6a7117a88ac26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49970d9c4aa74aee0e351d77a89e4ba3 = $(`<div id="html_49970d9c4aa74aee0e351d77a89e4ba3" style="width: 100.0%; height: 100.0%;">22 Bebidas Jota Efe Ind (Bebidas) - Ouro Fino, MG</div>`)[0];
+                popup_1df808a54c8948d25ca6a7117a88ac26.setContent(html_49970d9c4aa74aee0e351d77a89e4ba3);
+            
+        
+
+        marker_deebc42c08a0b51e1ece522365bb3a31.bindPopup(popup_1df808a54c8948d25ca6a7117a88ac26)
+        ;
+
+        
+    
+    
+                marker_deebc42c08a0b51e1ece522365bb3a31.setIcon(icon_71f8aa8d4ccbcf8adf0354964fd475ce);
+            
+    
+            var marker_54e9476d4bbd5d920e26b364ab4b58b4 = L.marker(
+                [-23.1887668, -46.884506],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_cdccb4d73b2e03934722e5ebfb74464a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5259b6a66c7cafcca58249bda7ce6bd4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47a6a0a234326b686ecc2d7f47ac46e1 = $(`<div id="html_47a6a0a234326b686ecc2d7f47ac46e1" style="width: 100.0%; height: 100.0%;">23 Bella Alimentos (Alimentos Processados) - Jundiai, SP</div>`)[0];
+                popup_5259b6a66c7cafcca58249bda7ce6bd4.setContent(html_47a6a0a234326b686ecc2d7f47ac46e1);
+            
+        
+
+        marker_54e9476d4bbd5d920e26b364ab4b58b4.bindPopup(popup_5259b6a66c7cafcca58249bda7ce6bd4)
+        ;
+
+        
+    
+    
+                marker_54e9476d4bbd5d920e26b364ab4b58b4.setIcon(icon_cdccb4d73b2e03934722e5ebfb74464a);
+            
+    
+            var marker_66a10e8c5143870ac5aec21e635803a7 = L.marker(
+                [-23.6866428, -46.6246935],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_584b2e40a58bd1cf2d1699753df03cff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_947bc406a43636481c0e8f2f3113a2f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5f119695454b4e2413e321f3bbfe7b90 = $(`<div id="html_5f119695454b4e2413e321f3bbfe7b90" style="width: 100.0%; height: 100.0%;">24 Kobber (Alimentos Processados) - Diadema, SP</div>`)[0];
+                popup_947bc406a43636481c0e8f2f3113a2f5.setContent(html_5f119695454b4e2413e321f3bbfe7b90);
+            
+        
+
+        marker_66a10e8c5143870ac5aec21e635803a7.bindPopup(popup_947bc406a43636481c0e8f2f3113a2f5)
+        ;
+
+        
+    
+    
+                marker_66a10e8c5143870ac5aec21e635803a7.setIcon(icon_584b2e40a58bd1cf2d1699753df03cff);
+            
+    
+            var marker_949a9fb4cb23832e284ef4d8c75c8277 = L.marker(
+                [-23.5234284, -46.1926671],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_7d5c2cbd644d4c5c6a403decab3f2a23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89337ae8d5614000b50a26a242bf0b5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a71b32f4533f63f0d30ef5dfd18e745f = $(`<div id="html_a71b32f4533f63f0d30ef5dfd18e745f" style="width: 100.0%; height: 100.0%;">25 CP Ovos (Proteina) - Mogi das Cruzes, SP</div>`)[0];
+                popup_89337ae8d5614000b50a26a242bf0b5e.setContent(html_a71b32f4533f63f0d30ef5dfd18e745f);
+            
+        
+
+        marker_949a9fb4cb23832e284ef4d8c75c8277.bindPopup(popup_89337ae8d5614000b50a26a242bf0b5e)
+        ;
+
+        
+    
+    
+                marker_949a9fb4cb23832e284ef4d8c75c8277.setIcon(icon_7d5c2cbd644d4c5c6a403decab3f2a23);
+            
+    
+            var marker_6bc6910f192593a93d405b1f800275a9 = L.marker(
+                [-22.7367652, -45.1070876],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_3e2b07e2625cbf430d9c43296ff8362d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ef5d4ae91a39017ad59f89a253f089a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fd145fd62b438135b3014c2586a9fe0 = $(`<div id="html_3fd145fd62b438135b3014c2586a9fe0" style="width: 100.0%; height: 100.0%;">26 Yakult (Alimentos Processados) - Lorena, SP</div>`)[0];
+                popup_9ef5d4ae91a39017ad59f89a253f089a.setContent(html_3fd145fd62b438135b3014c2586a9fe0);
+            
+        
+
+        marker_6bc6910f192593a93d405b1f800275a9.bindPopup(popup_9ef5d4ae91a39017ad59f89a253f089a)
+        ;
+
+        
+    
+    
+                marker_6bc6910f192593a93d405b1f800275a9.setIcon(icon_3e2b07e2625cbf430d9c43296ff8362d);
+            
+    
+            var marker_c1be81da52faef31ea157910c734d38e = L.marker(
+                [-22.7896225, -43.309929],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_48b5429c5675dce30cbedc584dc57c69 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ba7623c771e96dec2986d8ad39c4ead = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5888dedb7ee68c6937409d0f1cf3ff1d = $(`<div id="html_5888dedb7ee68c6937409d0f1cf3ff1d" style="width: 100.0%; height: 100.0%;">27 Frescatto (Proteina) - Duque de Caxias, RJ</div>`)[0];
+                popup_3ba7623c771e96dec2986d8ad39c4ead.setContent(html_5888dedb7ee68c6937409d0f1cf3ff1d);
+            
+        
+
+        marker_c1be81da52faef31ea157910c734d38e.bindPopup(popup_3ba7623c771e96dec2986d8ad39c4ead)
+        ;
+
+        
+    
+    
+                marker_c1be81da52faef31ea157910c734d38e.setIcon(icon_48b5429c5675dce30cbedc584dc57c69);
+            
+    
+            var marker_5248a81dcc83ab10997334076c493d22 = L.marker(
+                [-23.1867782, -45.8854538],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_cff6c8d0aafa2891da724b696b692caa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d669d6f9d54ee27ecc5706cb149939f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a48a86443dc11a0eeafc382a6aa1757e = $(`<div id="html_a48a86443dc11a0eeafc382a6aa1757e" style="width: 100.0%; height: 100.0%;">28 Koryma Prod. Alimenticios (Alimentos Processados) - São Jose dos Campos, SP</div>`)[0];
+                popup_0d669d6f9d54ee27ecc5706cb149939f.setContent(html_a48a86443dc11a0eeafc382a6aa1757e);
+            
+        
+
+        marker_5248a81dcc83ab10997334076c493d22.bindPopup(popup_0d669d6f9d54ee27ecc5706cb149939f)
+        ;
+
+        
+    
+    
+                marker_5248a81dcc83ab10997334076c493d22.setIcon(icon_cff6c8d0aafa2891da724b696b692caa);
+            
+    
+            var marker_e612fbcb4b587e565e2ebdf6ab9de8e9 = L.marker(
+                [-23.3644621, -46.7484765],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_0761e43c59de142ca525c0d6b812a402 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_354914e50bed589846ed3539e01b3670 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edde74328b6b63c133b3c821622b83fe = $(`<div id="html_edde74328b6b63c133b3c821622b83fe" style="width: 100.0%; height: 100.0%;">29 Bebidas Convençao (Bebidas) - Caieiras, SP</div>`)[0];
+                popup_354914e50bed589846ed3539e01b3670.setContent(html_edde74328b6b63c133b3c821622b83fe);
+            
+        
+
+        marker_e612fbcb4b587e565e2ebdf6ab9de8e9.bindPopup(popup_354914e50bed589846ed3539e01b3670)
+        ;
+
+        
+    
+    
+                marker_e612fbcb4b587e565e2ebdf6ab9de8e9.setIcon(icon_0761e43c59de142ca525c0d6b812a402);
+            
+    
+            var marker_27671bf4fec3a9de9414d3ecfb3292c1 = L.marker(
+                [-23.1887668, -46.884506],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_07dcebcab38a6114222ce66b21d2f659 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_480e6c3d82e0ee267675c957c59bcee8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_848af93627ed915b575b9a6402d7a451 = $(`<div id="html_848af93627ed915b575b9a6402d7a451" style="width: 100.0%; height: 100.0%;">30 Favinho Produtos Alimenticios (Alimentos Processados) - Jundiai, SP</div>`)[0];
+                popup_480e6c3d82e0ee267675c957c59bcee8.setContent(html_848af93627ed915b575b9a6402d7a451);
+            
+        
+
+        marker_27671bf4fec3a9de9414d3ecfb3292c1.bindPopup(popup_480e6c3d82e0ee267675c957c59bcee8)
+        ;
+
+        
+    
+    
+                marker_27671bf4fec3a9de9414d3ecfb3292c1.setIcon(icon_07dcebcab38a6114222ce66b21d2f659);
+            
+    
+            var marker_041459e4006a070b61c59251523eb364 = L.marker(
+                [-21.695625, -45.2543675],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_d07f62e4044cae3577f63a7004f4a3b1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd3cac1aef36c8d118df9709e3735c67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_213b4c5ad5726911ae8dc922d51f310a = $(`<div id="html_213b4c5ad5726911ae8dc922d51f310a" style="width: 100.0%; height: 100.0%;">31 Kaerpen Alimentos Ltda (Alimentos Processados) - Tres Corações, MG</div>`)[0];
+                popup_fd3cac1aef36c8d118df9709e3735c67.setContent(html_213b4c5ad5726911ae8dc922d51f310a);
+            
+        
+
+        marker_041459e4006a070b61c59251523eb364.bindPopup(popup_fd3cac1aef36c8d118df9709e3735c67)
+        ;
+
+        
+    
+    
+                marker_041459e4006a070b61c59251523eb364.setIcon(icon_d07f62e4044cae3577f63a7004f4a3b1);
+            
+    
+            var marker_5215cbd6493e19567a2adbecf5221d83 = L.marker(
+                [-23.4675941, -46.5277704],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_cb8ff04aa7d7bf54feda5674adc8e767 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77cd42edc02b2db077a37f4fc76413b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11a5525a3b76d48138da99e61ffa753e = $(`<div id="html_11a5525a3b76d48138da99e61ffa753e" style="width: 100.0%; height: 100.0%;">32 Puratos (Alimentos Processados) - Guarulhos, SP</div>`)[0];
+                popup_77cd42edc02b2db077a37f4fc76413b2.setContent(html_11a5525a3b76d48138da99e61ffa753e);
+            
+        
+
+        marker_5215cbd6493e19567a2adbecf5221d83.bindPopup(popup_77cd42edc02b2db077a37f4fc76413b2)
+        ;
+
+        
+    
+    
+                marker_5215cbd6493e19567a2adbecf5221d83.setIcon(icon_cb8ff04aa7d7bf54feda5674adc8e767);
+            
+    
+            var marker_5448cccfe7312a0e4b5e41a85832cde2 = L.marker(
+                [-23.6544825, -47.220856],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_c030c730f9d7bfa80fbfb37c4c0fddc7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2660ad1bb3d06025f0d0014fcb7298bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffd5889224bcc399c6cb3b17d3790415 = $(`<div id="html_ffd5889224bcc399c6cb3b17d3790415" style="width: 100.0%; height: 100.0%;">33 Norac Alimentos (Alimentos Processados) - Ibiuna,SP</div>`)[0];
+                popup_2660ad1bb3d06025f0d0014fcb7298bd.setContent(html_ffd5889224bcc399c6cb3b17d3790415);
+            
+        
+
+        marker_5448cccfe7312a0e4b5e41a85832cde2.bindPopup(popup_2660ad1bb3d06025f0d0014fcb7298bd)
+        ;
+
+        
+    
+    
+                marker_5448cccfe7312a0e4b5e41a85832cde2.setIcon(icon_c030c730f9d7bfa80fbfb37c4c0fddc7);
+            
+    
+            var marker_44b3185690a0dd471a8364f886a79950 = L.marker(
+                [-23.6866428, -46.6246935],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_045a9a7488bfb36b8b25e2142362b348 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7311052479ed414e33c9b734b8b761fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a612ea0ee219c2ec7ca603d6c588685 = $(`<div id="html_8a612ea0ee219c2ec7ca603d6c588685" style="width: 100.0%; height: 100.0%;">34 Solutaste (Alimentos Processados) - Diadema, SP</div>`)[0];
+                popup_7311052479ed414e33c9b734b8b761fb.setContent(html_8a612ea0ee219c2ec7ca603d6c588685);
+            
+        
+
+        marker_44b3185690a0dd471a8364f886a79950.bindPopup(popup_7311052479ed414e33c9b734b8b761fb)
+        ;
+
+        
+    
+    
+                marker_44b3185690a0dd471a8364f886a79950.setIcon(icon_045a9a7488bfb36b8b25e2142362b348);
+            
+    
+            var marker_182133919f0c6a7f5d2eddf03d8dca73 = L.marker(
+                [-22.738299, -45.5903769],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_b16bbce1ddacb6e9ae1fdde7e569a1c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b40b99e617ed93c17b137620f8d74200 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28dfcf93e9595a2057ee7b330c873e7d = $(`<div id="html_28dfcf93e9595a2057ee7b330c873e7d" style="width: 100.0%; height: 100.0%;">35 Minalba (Bebidas) - Campos do Jordao, SP</div>`)[0];
+                popup_b40b99e617ed93c17b137620f8d74200.setContent(html_28dfcf93e9595a2057ee7b330c873e7d);
+            
+        
+
+        marker_182133919f0c6a7f5d2eddf03d8dca73.bindPopup(popup_b40b99e617ed93c17b137620f8d74200)
+        ;
+
+        
+    
+    
+                marker_182133919f0c6a7f5d2eddf03d8dca73.setIcon(icon_b16bbce1ddacb6e9ae1fdde7e569a1c0);
+            
+    
+            var marker_7c169631c629225b2945872f9eedf5af = L.marker(
+                [-23.6866428, -46.6246935],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_3969844325169a0cc3cb8906ff8cfe26 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b48ad90b4b1795613f490f6a0e9c6835 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d525c03f13e634bb619281d44e24df9f = $(`<div id="html_d525c03f13e634bb619281d44e24df9f" style="width: 100.0%; height: 100.0%;">36 Cervejaria Votus (Bebidas) - Diadema, SP</div>`)[0];
+                popup_b48ad90b4b1795613f490f6a0e9c6835.setContent(html_d525c03f13e634bb619281d44e24df9f);
+            
+        
+
+        marker_7c169631c629225b2945872f9eedf5af.bindPopup(popup_b48ad90b4b1795613f490f6a0e9c6835)
+        ;
+
+        
+    
+    
+                marker_7c169631c629225b2945872f9eedf5af.setIcon(icon_3969844325169a0cc3cb8906ff8cfe26);
+            
+    
+            var marker_2c3b6a3d84533e3399f1431670f480b3 = L.marker(
+                [-23.6866428, -46.6246935],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_6bbd9e8e53b52a44a9803ec991d1c2c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a04c21bb244c413bf8017a126e9f0028 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4aa8fbeb7e195c376a78cc594d4f30e6 = $(`<div id="html_4aa8fbeb7e195c376a78cc594d4f30e6" style="width: 100.0%; height: 100.0%;">37 Kiespeto (Proteina) - Diadema, SP</div>`)[0];
+                popup_a04c21bb244c413bf8017a126e9f0028.setContent(html_4aa8fbeb7e195c376a78cc594d4f30e6);
+            
+        
+
+        marker_2c3b6a3d84533e3399f1431670f480b3.bindPopup(popup_a04c21bb244c413bf8017a126e9f0028)
+        ;
+
+        
+    
+    
+                marker_2c3b6a3d84533e3399f1431670f480b3.setIcon(icon_6bbd9e8e53b52a44a9803ec991d1c2c5);
+            
+    
+            var marker_cc4c6c1af632aac10894a41b0f3ff9dc = L.marker(
+                [-23.031448, -45.5612792],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_1c238bcdb8af28eebbac85b338ab7298 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0e0d42e8380e001271cfbd69a6e4d09c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_daac3448bf8498fd166898b90f42ba59 = $(`<div id="html_daac3448bf8498fd166898b90f42ba59" style="width: 100.0%; height: 100.0%;">38 Oruam Alimentos (Alimentos Processados) - Taubate, SP</div>`)[0];
+                popup_0e0d42e8380e001271cfbd69a6e4d09c.setContent(html_daac3448bf8498fd166898b90f42ba59);
+            
+        
+
+        marker_cc4c6c1af632aac10894a41b0f3ff9dc.bindPopup(popup_0e0d42e8380e001271cfbd69a6e4d09c)
+        ;
+
+        
+    
+    
+                marker_cc4c6c1af632aac10894a41b0f3ff9dc.setIcon(icon_1c238bcdb8af28eebbac85b338ab7298);
+            
+    
+            var marker_92e9c38caab53e3debf73377183d2bbc = L.marker(
+                [-23.1887668, -46.884506],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_d773133e9167513d3dd389b8c8316559 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e46ec14ebb4020826c9bbc212a23f13a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1e18dbd8ecc1fed5685386b95b53e8e = $(`<div id="html_d1e18dbd8ecc1fed5685386b95b53e8e" style="width: 100.0%; height: 100.0%;">39 Regilu Alimentos (Alimentos Processados) - Jundiai, SP</div>`)[0];
+                popup_e46ec14ebb4020826c9bbc212a23f13a.setContent(html_d1e18dbd8ecc1fed5685386b95b53e8e);
+            
+        
+
+        marker_92e9c38caab53e3debf73377183d2bbc.bindPopup(popup_e46ec14ebb4020826c9bbc212a23f13a)
+        ;
+
+        
+    
+    
+                marker_92e9c38caab53e3debf73377183d2bbc.setIcon(icon_d773133e9167513d3dd389b8c8316559);
+            
+    
+            var marker_a5665047de30d58da7bb29fedde97cac = L.marker(
+                [-23.6533509, -46.5279039],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_afaca7c312a98ecad28f47916f4e0192 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_201e825e98858b05e3232cf1533ff906 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f069b2ada5e69aad4a111666525710c = $(`<div id="html_0f069b2ada5e69aad4a111666525710c" style="width: 100.0%; height: 100.0%;">40 LePetit (Alimentos Processados) - Santo Andre,SP</div>`)[0];
+                popup_201e825e98858b05e3232cf1533ff906.setContent(html_0f069b2ada5e69aad4a111666525710c);
+            
+        
+
+        marker_a5665047de30d58da7bb29fedde97cac.bindPopup(popup_201e825e98858b05e3232cf1533ff906)
+        ;
+
+        
+    
+    
+                marker_a5665047de30d58da7bb29fedde97cac.setIcon(icon_afaca7c312a98ecad28f47916f4e0192);
+            
+    
+            var marker_31da34d053b928d907cb6756cd632dc1 = L.marker(
+                [-23.7080345, -46.5506747],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_29f4f596169411c2c7f3fb7493391772 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c40b9a6f904c50a969d1d521619ca0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_723e15b132e04f40b37a508a1df65a2e = $(`<div id="html_723e15b132e04f40b37a508a1df65a2e" style="width: 100.0%; height: 100.0%;">41 Marba (Proteina) - São Bernardo do Campo,SP</div>`)[0];
+                popup_4c40b9a6f904c50a969d1d521619ca0d.setContent(html_723e15b132e04f40b37a508a1df65a2e);
+            
+        
+
+        marker_31da34d053b928d907cb6756cd632dc1.bindPopup(popup_4c40b9a6f904c50a969d1d521619ca0d)
+        ;
+
+        
+    
+    
+                marker_31da34d053b928d907cb6756cd632dc1.setIcon(icon_29f4f596169411c2c7f3fb7493391772);
+            
+    
+            var marker_a40b6d0d43093ddc54b6ea30ef4a3992 = L.marker(
+                [-23.6188336, -46.554124],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_78a490ec455a2d2cb827bc33c4bbbde1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4e39f5a3dae3b35230093288b18b881 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_616d6f233c9ac67252b66ddae741448d = $(`<div id="html_616d6f233c9ac67252b66ddae741448d" style="width: 100.0%; height: 100.0%;">42 Adria Alimentos (Alimentos Processados) - São Caetano Sul, SP</div>`)[0];
+                popup_f4e39f5a3dae3b35230093288b18b881.setContent(html_616d6f233c9ac67252b66ddae741448d);
+            
+        
+
+        marker_a40b6d0d43093ddc54b6ea30ef4a3992.bindPopup(popup_f4e39f5a3dae3b35230093288b18b881)
+        ;
+
+        
+    
+    
+                marker_a40b6d0d43093ddc54b6ea30ef4a3992.setIcon(icon_78a490ec455a2d2cb827bc33c4bbbde1);
+            
+    
+            var marker_455dfe3ca9ef3f6af10ca0a096eeeacf = L.marker(
+                [-20.0214251, -44.0621506],
+                {
+}
+            ).addTo(marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7);
+        
+    
+            var icon_2ed1f0a8c5cc89f3e9748e637ac5f550 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d61926665b60a6dd5cdbe4b70d24e224 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_291a344fc8b17f97a25da76291693b7b = $(`<div id="html_291a344fc8b17f97a25da76291693b7b" style="width: 100.0%; height: 100.0%;">43 Supremo Carnes (-) - Ibirité, MG</div>`)[0];
+                popup_d61926665b60a6dd5cdbe4b70d24e224.setContent(html_291a344fc8b17f97a25da76291693b7b);
+            
+        
+
+        marker_455dfe3ca9ef3f6af10ca0a096eeeacf.bindPopup(popup_d61926665b60a6dd5cdbe4b70d24e224)
+        ;
+
+        
+    
+    
+                marker_455dfe3ca9ef3f6af10ca0a096eeeacf.setIcon(icon_2ed1f0a8c5cc89f3e9748e637ac5f550);
+            
+    
+            marker_cluster_7932d781aa685ac6bcc44e376a2d5eb7.addTo(map_517d53d7a5f527ffb36036c4b696c299);
+        
+</script>
+</html>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            var popups = document.querySelectorAll(".leaflet-marker-icon");
+            setTimeout(() => {
+                for (let i = 0; i < popups.length; i++) {
+                    popups[i].click();
+                }
+            }, 1000);
+        });
+    </script>
+    
